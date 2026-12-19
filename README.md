@@ -1,10 +1,10 @@
-[![arckhe-curso-suporte — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-suporte/)
+[![arckhe-curso-suporte — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-suporte/guia/)
 
 # arckhe-curso-suporte — ARCKHÉ AI
 
 Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
-**URL:** https://linnoff88-dev.github.io/arckhe-curso-suporte/
+**URL:** https://linnoff88-dev.github.io/arckhe-curso-suporte/guia/
 
 ## Estrutura
 
@@ -17,7 +17,7 @@ Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
 ## Navegação
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-suporte/)
+- [Página publicada](https://linnoff88-dev.github.io/arckhe-curso-suporte/guia/)
 - [Repositório](https://github.com/linnoff88-dev/arckhe-curso-suporte)
 
 ---
